@@ -7,4 +7,5 @@
 ### [🍊귤락] 개인 기록
 - [24_07_12 오늘의 시](https://github.com/taco-official/klkl-client/wiki/24_07_12-%EC%98%A4%EB%8A%98%EC%9D%98-%EC%8B%9C)
 
-## [영성] 개인 기록
+---
+### [영성] 개인 기록
