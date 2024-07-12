@@ -1,1 +1,1 @@
-Welcome to the klkl-client wiki!
+![문풍당당](https://media1.tenor.com/m/OyKEm7Xv0R8AAAAC/%EB%AC%B8%EA%B3%BC-%EB%AC%B8%ED%92%8D%EB%8B%B9%EB%8B%B9.gif)
